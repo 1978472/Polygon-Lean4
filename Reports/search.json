@@ -1,0 +1,126 @@
+[
+  [
+    "mse",
+    "https://api.stackexchange.com/2.3/questions/5153591;5152423?site=math&filter=withbody",
+    "200",
+    4468,
+    [
+      "Is this sharp Power-Sum inequality for maximal polygon areas true?",
+      "An inequality for polygon area formed by adding the sides of two polygons"
+    ]
+  ],
+  [
+    "answers",
+    "https://api.stackexchange.com/2.3/questions/5153591;5152423/answers?site=math&filter=withbody",
+    "200",
+    3241,
+    []
+  ],
+  [
+    "mo",
+    "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=cyclic%20polygon%20area",
+    "200",
+    11334,
+    [
+      "To find the least area cyclic quadrilateral that contains a given set of points",
+      "Trigonometry and plane geometry",
+      "Forming the polygon of max area given edge lengths in random order",
+      "Incenter-of-mass of a polygon",
+      "What are the $\\\\inf$ and $\\\\sup$ of the area of quadrilateral given its sides length?",
+      "Realization spaces of 3-dimensional polytopes with fixed face areas",
+      "Dissection of polygons into triangles with least number of intermediate pieces",
+      "Scissor congruence for foliated polygons",
+      "Polynomial invariant relating the circumradius and sides of a cyclic polygon",
+      "Calculating radii allowing for circular placement of polygonal linkage&#39;s joints"
+    ]
+  ],
+  [
+    "crossref",
+    "https://api.crossref.org/works?query.title=cyclic%20polygon%20area%20inequality&rows=8",
+    "200",
+    23183,
+    [
+      "89.16 A polygon inequality",
+      "A CYCLIC POLYGON PROBLEM",
+      "Some polygon area theorems",
+      "karez-drainage-area-polygon",
+      "Polygon Area and Perimeter",
+      "Entanglement polygon inequality in qubit systems",
+      "Polygon Area and Perimeter",
+      "Area of a polygon"
+    ]
+  ],
+  [
+    "openalex",
+    "https://api.openalex.org/works?search=maximal%20polygon%20area%20concavity&per_page=8",
+    "200",
+    161013,
+    [
+      "The sharp power-sum range for maximal polygon area",
+      "Finding all Maximal Area Parallelograms in a Convex Polygon",
+      "Maximum-Area Small Polygons of Even Order",
+      "Shape recognition: convexities, concavities and things in between",
+      "Concavity analysis of the tangent method",
+      "Unknown object grasping by using concavity",
+      "Approximate convex decomposition of polygons",
+      "Shape recognition: Convexities, concavities and things in between"
+    ]
+  ],
+  [
+    "s2",
+    "https://api.semanticscholar.org/graph/v1/paper/search?query=cyclic%20polygon%20area&limit=8&fields=title,externalIds",
+    "429",
+    174,
+    []
+  ],
+  [
+    "scholar",
+    "https://scholar.google.com/scholar?q=%22maximal+polygon+area%22+concavity",
+    "429",
+    3313,
+    [
+      "https://scholar.google.com/scholar?q=%22maximal+polygon+area%22+concavity"
+    ]
+  ],
+  [
+    "zb",
+    "https://api.zbmath.org/v1/document/_search?search_string=ti%3Acyclic%20polygons",
+    "000",
+    0,
+    []
+  ],
+  [
+    "mr",
+    "https://mathscinet.ams.org/mathscinet/publications-search?query=cyclic%20polygon%20area",
+    "200",
+    5614,
+    [
+      "Where Are You From"
+    ]
+  ],
+  [
+    "arxiv",
+    "https://export.arxiv.org/api/query?search_query=all:%22cyclic%20polygons%22&max_results=10",
+    "200",
+    17313,
+    [
+      "arXiv Query: search_query=all:\"cyclic polygons\"&amp;id_list=&amp;start=0&amp;max_results=10",
+      "Cyclic polygons in classical geometry",
+      "A \"right\" path to cyclic polygons",
+      "A variational principle for cyclic polygons with prescribed edge lengths",
+      "Deviations for generalized tiling billiards in cyclic polygons",
+      "Star Decompositions of a Cyclic Polygon",
+      "Cyclic Polygon Plots",
+      "Geometric constructibility of cyclic polygons and a limit theorem",
+      "Semiprime Rigidity and Growth along Powers in Integer-Sided Cyclic Polygons",
+      "General method of Complex Polynomial for determining the radius of the circle circumscribed to a cyclic polygon an arbitrary number of sides, and some important consequences"
+    ]
+  ],
+  [
+    "github",
+    "https://api.github.com/search/repositories?q=polygon+area+language:Lean",
+    "200",
+    14178,
+    []
+  ]
+]

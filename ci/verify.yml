@@ -1,0 +1,18 @@
+name: verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: true
+          use-mathlib-cache: true
+      - run: python3 audit.py
+      - run: lake env lean --run Replay.lean

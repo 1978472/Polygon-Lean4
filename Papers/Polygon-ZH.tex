@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{ctexart}
+\usepackage[margin=21mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\section*{边长幂和与多边形最大面积}
+
+frost mercy
+
+\section*{闭链上界与二阶变分}
+
+本文重证 He [1] 已公开的结论，回应 Sinha [2] 的问题。我们用有限次配方比较面积，用固定参数处理外心在外的情形，并给出显式反例区间。
+
+\section*{1　定理与幂坐标}
+
+设 $n\ge3$。对正边长表 $\ell$ 要求每一项小于其余项之和。记 $M(\ell)$ 为具有这些边长的非退化简单平面多边形的最大无向面积。对任意固定配对的两张表 $a,b$ 及实数 $p\ge1$，令 $c_i=(a_i^p+b_i^p)^{1/p}$。则
+
+\[M(c)^{p/2}\ge M(a)^{p/2}+M(b)^{p/2}\qquad(1\le p\le4).\]
+
+等号恰在某个 $\lambda>0$ 满足 $b=\lambda a$ 时成立。任意 $p>4$ 都有非退化三角形严格违反此式。
+
+令 $z_i=\ell_i^p$，$F(z)=M(\ell)^{p/2}$。严格不等式给出开集。对任意两点，逐坐标严格单调性及 Minkowski 不等式给出
+
+\[c_i=\|(a_i,b_i)\|_p<\left\|\sum_{j\ne i}(a_j,b_j)\right\|_p\le\sum_{j\ne i} c_j .\]
+
+定义域对加法和正数倍封闭，因而是凸锥。缩放面积得到 $F(tz)=tF(z)$。故只需证明非共线端点间严格凹，再用中点不等式。
+
+\section*{2　圆内接实现}
+
+由 Pinelis [3]，给定顺序存在唯一的凸圆内接实现（相差等距变换）。设半径为 $R$，依次取正向弧所对圆心角的一半 $\theta_i$。扇形三角形按方向求和给出
+
+\[\sum\theta_i=\pi,\quad \ell_i=2R\sin\theta_i,\quad A=R^2 W,\quad W=\sum w_i,\quad w_i=\sin\theta_i\cos\theta_i .\]
+
+角均在 $(0,\pi)$ 中。至多一项不锐，优弧对应负贡献，凸多边形仍有 $W>0$。重排这些弧不改变面积。
+
+\newpage
+\section*{3　闭链面积的有限上界}
+
+将平面认作复平面。取任意闭链的有序边向量 $v_i$，其有向面积为 $A_v$。由鞋带公式及部分和表示顶点，
+
+\[4A_v=2\sum_{i<j}\det(v_i,v_j),\qquad \det(x,y)=\operatorname{Im}(\bar x y).\]
+
+合并前两边 $x,y$，同时把对应角 $\alpha,\beta$ 换成其和。只要还有至少三边，$\alpha+\beta<\pi$。记 $a=\cot\alpha,b=\cot\beta$，则 $a+b=\sin(\alpha+\beta)/(\sin\alpha\sin\beta)>0$。展开得
+
+\[a|x|^2+b|y|^2-\cot(\alpha+\beta)|x+y|^2-2\det(x,y)\]
+
+\[=\frac{|(a+\mathrm i)x-(b-\mathrm i)y|^2}{a+b}\ge0.\]
+
+其余行列式之和因双线性不变。故每次合并都不增加下式左端。最后两边相反，角互补，差为零。于是
+
+\[\sum_i\cot\theta_i\,|v_i|^2-4A_v\ge0.\]
+
+简单多边形取正向，若 $\lvert v_i\rvert=\ell_i$，四倍面积的上界正好为 $4R^2 W$。圆内接实现达到此值，故 $M=R^2W$。这个论证同时覆盖直径和优弧。
+
+\section*{4　光滑性}
+
+考察边长及角和关于 $(R,\theta)$ 的方形雅可比。固定输出，若无直径边则 $d\theta_i=-t_i\,dR/R$，其中 $t_i=\tan\theta_i$。全锐时 $T=\sum t_i>0$。若 $\theta_0$ 钝，则 $s=\pi-\theta_0$ 是其余至少两个正角之和，反复用正切加法得 $\tan s>\sum_{i\ne0}t_i$，故 $T<0$。
+
+因此 $dR=0$，各角微分为零。直径边直接给出 $dR=0$，其他边确定其角，角和确定最后一角。核平凡，由隐函数定理及局部实现的唯一性，$M$ 光滑。
+
+\newpage
+\section*{5　沿直线的二阶变化}
+
+在幂坐标中沿直线运动，记 $u_i=\dot\ell_i/\ell_i$，$r=\dot R/R$。微分 $z_i$ 两次、弦长一次得到
+
+\[\ddot\ell_i=-(p-1)\ell_i u_i^2,\qquad \sin\theta_i(u_i-r)=\cos\theta_i\dot\theta_i .\]
+
+由 $\sum\dot\theta_i=0$ 和 $\cos(2\theta)=2\cos^2\theta-1$，微分 $R^2W$，再微分中间一式，得
+
+\[\dot M=R\sum\cos\theta_i\dot\ell_i=2R^2\sum w_i u_i ,\]
+
+\[\frac{\ddot M}{2R^2}=\sum_i\big[w_i r u_i-\sin^2\theta_i\dot\theta_i u_i-(p-1)w_i u_i^2\big].\]
+
+无直径边时 $\dot\theta_i=t_i(u_i-r)$，$r=\sum t_i u_i/T$。用 $w_i(1+t_i^2)=t_i$，化为
+
+\[\frac{\ddot M}{2R^2}=\frac{(\sum t_i u_i)^2}{T}-\sum [t_i+(p-2)w_i]u_i^2.\]
+
+对总和非零的权定义 $V_d=\sum d_i u_i^2-(\sum d_i u_i)^2/\sum d_i$。由复合求导，
+
+\[\ddot F=pR^2M^{p/2-1}Q_p,\quad Q_p=-V_t-(p-2)V_w=\frac{(4-p)Q_1+(p-1)Q_4}{3}.\]
+
+固定形状和相对速度比较二次型。因齐次性，$D^2F(z)z=0$，把 $u$ 减去常向量仅改变径向分量。下文假定 $u$ 非常数。
+
+\section*{6　圆心在内部与直径边}
+
+全锐时 $t_i>w_i>0$。正权时 $V_d=\min_c\sum d_i(u_i-c)^2$，在 $t$ 的极小点比较即得 $V_t>V_w>0$。若 $\theta_0=\pi/2$，取 $u_0=0$，于是 $r=0$。上面的未约分公式中第零项消失。故略去第零项，直接得到
+
+\[Q_1=-\sum(t_i-w_i)u_i^2-(\sum w_i u_i)^2/W<0,\qquad Q_4=-\sum t_i u_i^2-2V_w<0.\]
+
+\newpage
+\section*{7　外心在外的固定参数估计}
+
+若 $\theta_0$ 钝，令 $u_0=0$。以下求和略去零项。设 $P=\tan s$，$b=P/(1+P^2)$，故 $t_0=-P,w_0=-b$。记
+
+\[D=P-\sum t_i>0,\quad W=\sum w_i-b>0,\quad U=\sum t_i u_i,\quad V=\sum w_i u_i.\]
+
+直接代入得 $Q_1=-\sum(t_i-w_i)u_i^2-U^2/D-V^2/W<0$。另设
+
+\[d_i=t_i+2w_i,\quad S=\sum t_iw_i/d_i,\quad E=\sum d_i u_i^2+U^2/D>0.\]
+
+取 $\lambda=b/P$。对 $V=\sum(w_i-\lambda t_i)u_i+\lambda U$ 用加权柯西得
+
+\[V^2\le EB,\qquad B=\sum (w_i-\lambda t_i)^2/d_i+\lambda^2D.\]
+
+将 $2w_i^2/d_i=w_i-t_iw_i/d_i$ 和 $t_i^2/d_i=t_i-2t_iw_i/d_i$ 代入，得到
+
+\[2B-W=b+2\lambda^2P-(1+2\lambda)^2S=(1+2\lambda)^2[H(P)-S],\]
+
+\[H(a)=a/(3+a^2),\qquad S=\sum H(t_i).\]
+
+对 $a,y>0$ 且 $ay<1$，下式为正。
+
+\[H(a)+H(y)-H\left(\frac{a+y}{1-ay}\right)\]
+
+\[=\frac{4ay(a+y)(a^2y^2+a^2+ay+y^2)}{(a^2+3)(y^2+3)((a+y)^2+3(1-ay)^2)}.\]
+
+每次合并的角和小于 $\pi/2$，故由余弦加法得 $ay<1$。迭代正切加法得 $S>H(P)$，故 $2B<W$，$Q_4=-E+2V^2/W<0$。
+
+\section*{8　等号}
+
+沿 $z+\tau(v-z)$，若 $u$ 为常向量，则 $v-z$ 与该点成比例，故端点共线。否则二阶导数处处负，中点严格不等式与齐次性给出严格超可加性。共线等价于原配对成正比例，此时齐次性给出等号。
+
+\newpage
+\section*{9　显式的三角形反例区间}
+
+取任意实数 $p>4$。对边长 $(1,1,z^{1/p})$，$0<z<L=2^p$，从底边中点作高，得面积的 $p/2$ 次幂为
+
+\[g(z)=4^{-p/2}z^{1/2}(4-x)^{p/4},\qquad x=z^{2/p}.\]
+
+因 $zx'=2x/p$，对数求导两次得到
+
+\[\frac{zg'}{g}=\frac{2-x}{4-x},\qquad\frac{z^2g''}{g}=\frac{2[(p-2)x-2p]}{p(4-x)^2}.\]
+
+令 $K=(2p/(p-2))^{p/2}$。由 $p>4$ 得 $0<K<L$。故 $g$ 在 $(K,L)$ 严格凸。取 $z_1=(2K+L)/3$ 和 $z_2=(K+2L)/3$。合并后的三角形等于中点三角形放大 $2^{1/p}$ 倍，仍非退化。因此
+
+\[M(c)^{p/2}=2g((z_1+z_2)/2)<g(z_1)+g(z_2).\]
+
+\section*{文献与研究范围}
+
+[1] Zixuan He, The sharp power-sum range for maximal polygon area. Zenodo, 2026-12-10. DOI 10.5281/zenodo.25026762.
+
+[2] Nilotpal Kanti Sinha, Mathematics Stack Exchange, questions 5153591 and 5152423. See also cubesteak, answer 5152427.
+
+[3] Iosif Pinelis, Cyclic polygons with given edge lengths: Existence and uniqueness. Journal of Geometry 82 (2005), 156–171. DOI 10.1007/s00022-005-1752-8.
+
+[1] 已包含定理、等号和最优性。本文采用闭链归并、固定参数估计和等腰截面。原稿由 ChatGPT 推导与撰写，Codex 完成文献复核、改写、推导补充、数值测试与 Lean 形式化。完整几何结论已在下页列明的模型下通过内核验证。本文未经独立同行评审。
+
+\newpage
+\section*{附录　形式化语句与验证范围}
+
+代码使用 Lean 4.24.0 与同版本 Mathlib。下列定理位于 Polygon 命名空间。索引类型可为任意至少有三个元素的有限类型，两组边使用相同索引表示任意预先指定的配对。
+
+\section*{几何对象}
+
+平面是实数对。选定起点后，按有序边向量累加，末边由闭合条件确定。所有边的平方长度与给定边长的平方按排列逐项相等。每一条边取参数区间 $[0,1)$。这些半开线段两两不交，故除了首尾闭合外，折线不重复经过同一点。
+
+面积定义为鞋带公式绝对值的一半，只收录正值。最大面积先取上确界，再由圆上构造证明它属于该集合。形式化未另证鞋带公式与内部区域的勒贝格测度相等。
+
+\section*{可复核的结论}
+
+$\mathtt{main\_inequality}$ 同时证明三组最大值可达、合并边长可行、主不等式及双向等号条件。$\mathtt{counterexamples}$ 对每个实数 $p>4$ 给出三边反例。$\mathtt{optimal\_range}$ 将普遍有效性与 $p\le4$ 联系起来，前提为 $p\ge1$。
+
+代码通过介值定理构造半径，直接验证雅可比可逆并应用局部逆定理，无需引入外部几何公理。两次本地构建和 96 条具名定理的公理检查通过。项目声明也在同版 Lean 内核中重新检查。
+
+\end{document}

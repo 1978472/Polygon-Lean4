@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\section*{Power sums and maximal polygon area}
+
+frost mercy
+
+\section*{A closed-chain bound and second variations}
+
+We revisit the theorem published as a preprint by He [1] in response to Sinha [2]. We use a finite square completion for the area comparison, a fixed parameter for exterior centers, and an explicit interval of counterexamples.
+
+\section*{1  Theorem and powered coordinates}
+
+Let $n\ge3$. In each positive side list $\ell$, require every entry to be smaller than the sum of the others. Let $M(\ell)$ be the greatest unsigned area of a nondegenerate simple plane polygon with those sides. For any fixed pairing of two such lists $a,b$ and real $p\ge1$, put $c_i=(a_i^p+b_i^p)^{1/p}$. Then
+
+\[M(c)^{p/2}\ge M(a)^{p/2}+M(b)^{p/2}\qquad(1\le p\le4).\]
+
+Equality holds exactly when $b=\lambda a$ for some $\lambda>0$. Each $p>4$ admits strict violations by nondegenerate triangles.
+
+Write $z_i=\ell_i^p$ and $F(z)=M(\ell)^{p/2}$. Strict inequalities define an open set. Strict coordinate monotonicity and Minkowski give
+
+\[c_i=\|(a_i,b_i)\|_p<\left\|\sum_{j\ne i}(a_j,b_j)\right\|_p\le\sum_{j\ne i} c_j .\]
+
+The domain is closed under addition and positive scaling, hence is a convex cone. Area scaling gives $F(tz)=tF(z)$. It suffices to prove strict concavity between noncollinear endpoints and use the midpoint.
+
+\section*{2  Cyclic realization}
+
+By Pinelis [3] there is a unique convex cyclic realization up to isometry in the specified order. Write $R$ for its radius and $\theta_i$ for half the angle of each successive positive arc. Signed triangles from the center give
+
+\[\sum\theta_i=\pi,\quad \ell_i=2R\sin\theta_i,\quad A=R^2 W,\quad W=\sum w_i,\quad w_i=\sin\theta_i\cos\theta_i .\]
+
+All angles lie in $(0,\pi)$. At most one is nonacute. A major arc contributes negatively, yet convexity gives $W>0$. Reordering the arcs preserves area.
+
+\newpage
+\section*{3  A finite bound for closed chains}
+
+Identify the plane with the complex numbers. For any ordered closed chain of edge vectors $v_i$ let $A_v$ be its signed area. The shoelace formula with vertices written as partial sums gives
+
+\[4A_v=2\sum_{i<j}\det(v_i,v_j),\qquad \det(x,y)=\operatorname{Im}(\bar x y).\]
+
+Merge the first two edges $x,y$ and add their angles $\alpha,\beta$. While at least three edges remain, $\alpha+\beta<\pi$. Set $a=\cot\alpha,b=\cot\beta$. Then $a+b=\sin(\alpha+\beta)/(\sin\alpha\sin\beta)>0$. Expansion gives
+
+\[a|x|^2+b|y|^2-\cot(\alpha+\beta)|x+y|^2-2\det(x,y)\]
+
+\[=\frac{|(a+\mathrm i)x-(b-\mathrm i)y|^2}{a+b}\ge0.\]
+
+Bilinearity preserves the remaining determinant sum. Each merge therefore decreases the following deficit weakly. The two final edges are opposite and their angles supplementary, so the terminal deficit vanishes. Thus
+
+\[\sum_i\cot\theta_i\,|v_i|^2-4A_v\ge0.\]
+
+Orient any simple competitor positively. For $\lvert v_i\rvert=\ell_i$ the upper bound on four times the area is precisely $4R^2W$, attained by the cyclic realization. Thus $M=R^2W$, including diameters and major arcs.
+
+\section*{4  Smoothness}
+
+Consider the square Jacobian of the lengths and angle sum in $(R,\theta)$. At fixed output, away from diameters $d\theta_i=-t_i\,dR/R$ with $t_i=\tan\theta_i$. If all are acute, $T=\sum t_i>0$. For obtuse $\theta_0$, $s=\pi-\theta_0$ sums at least two positive angles. Iterated tangent addition gives $\tan s>\sum_{i\ne0}t_i$, hence $T<0$.
+
+Thus $dR=0$ and all angle variations vanish. A diameter directly forces $dR=0$, the other sides fix their angles, and the sum fixes the last. The kernel is trivial. The implicit function theorem and uniqueness of the local realization give smoothness of $M$.
+
+\newpage
+\section*{5  Second variation along a line}
+
+Move along a straight line in powered coordinates. Put $u_i=\dot\ell_i/\ell_i$ and $r=\dot R/R$. Differentiate $z_i$ twice and the chord lengths once to get
+
+\[\ddot\ell_i=-(p-1)\ell_i u_i^2,\qquad \sin\theta_i(u_i-r)=\cos\theta_i\dot\theta_i .\]
+
+Using $\sum\dot\theta_i=0$ and $\cos(2\theta)=2\cos^2\theta-1$, differentiate $R^2W$ and then the middle expression below to obtain
+
+\[\dot M=R\sum\cos\theta_i\dot\ell_i=2R^2\sum w_i u_i ,\]
+
+\[\frac{\ddot M}{2R^2}=\sum_i\big[w_i r u_i-\sin^2\theta_i\dot\theta_i u_i-(p-1)w_i u_i^2\big].\]
+
+Without a diameter, $\dot\theta_i=t_i(u_i-r)$ and $r=\sum t_i u_i/T$. Using $w_i(1+t_i^2)=t_i$ gives
+
+\[\frac{\ddot M}{2R^2}=\frac{(\sum t_i u_i)^2}{T}-\sum [t_i+(p-2)w_i]u_i^2.\]
+
+For weights of nonzero total put $V_d=\sum d_i u_i^2-(\sum d_i u_i)^2/\sum d_i$. The chain rule yields
+
+\[\ddot F=pR^2M^{p/2-1}Q_p,\quad Q_p=-V_t-(p-2)V_w=\frac{(4-p)Q_1+(p-1)Q_4}{3}.\]
+
+Compare the forms at fixed shape and relative velocity. Homogeneity yields $D^2F(z)z=0$, so subtracting a common constant from $u$ only changes the radial component. Assume henceforth that $u$ is nonconstant.
+
+\section*{6  Interior centers and diameters}
+
+For acute angles $t_i>w_i>0$. Positive weights give $V_d=\min_c\sum d_i(u_i-c)^2$. Compare at the minimizer for $t$ to get $V_t>V_w>0$. For $\theta_0=\pi/2$ choose $u_0=0$, so $r=0$. Term zero disappears from the unsimplified formula above. Omitting it gives directly
+
+\[Q_1=-\sum(t_i-w_i)u_i^2-(\sum w_i u_i)^2/W<0,\qquad Q_4=-\sum t_i u_i^2-2V_w<0.\]
+
+\newpage
+\section*{7  A fixed parameter for exterior centers}
+
+For obtuse $\theta_0$ set $u_0=0$ and omit index zero from sums. Write $P=\tan s$ and $b=P/(1+P^2)$, so $t_0=-P,w_0=-b$. Define
+
+\[D=P-\sum t_i>0,\quad W=\sum w_i-b>0,\quad U=\sum t_i u_i,\quad V=\sum w_i u_i.\]
+
+Direct substitution gives $Q_1=-\sum(t_i-w_i)u_i^2-U^2/D-V^2/W<0$. Also put
+
+\[d_i=t_i+2w_i,\quad S=\sum t_iw_i/d_i,\quad E=\sum d_i u_i^2+U^2/D>0.\]
+
+Take $\lambda=b/P$. Weighted Cauchy applied to $V=\sum(w_i-\lambda t_i)u_i+\lambda U$ gives
+
+\[V^2\le EB,\qquad B=\sum (w_i-\lambda t_i)^2/d_i+\lambda^2D.\]
+
+Substitute $2w_i^2/d_i=w_i-t_iw_i/d_i$ and $t_i^2/d_i=t_i-2t_iw_i/d_i$ to obtain
+
+\[2B-W=b+2\lambda^2P-(1+2\lambda)^2S=(1+2\lambda)^2[H(P)-S],\]
+
+\[H(a)=a/(3+a^2),\qquad S=\sum H(t_i).\]
+
+For $a,y>0$ with $ay<1$ the following difference is positive.
+
+\[H(a)+H(y)-H\left(\frac{a+y}{1-ay}\right)\]
+
+\[=\frac{4ay(a+y)(a^2y^2+a^2+ay+y^2)}{(a^2+3)(y^2+3)((a+y)^2+3(1-ay)^2)}.\]
+
+Each partial angle sum is below $\pi/2$, so cosine addition gives $ay<1$. Iterating tangent addition yields $S>H(P)$, hence $2B<W$ and $Q_4=-E+2V^2/W<0$.
+
+\section*{8  Equality}
+
+On $z+\tau(v-z)$, constant $u$ would make $v-z$ proportional to that point, forcing collinear endpoints. Otherwise the second derivative is negative throughout. Strict midpoint concavity and homogeneity give strict superadditivity. Collinearity is equivalent to proportional paired sides and gives equality by homogeneity.
+
+\newpage
+\section*{9  An explicit triangle interval}
+
+Fix any real $p>4$. For sides $(1,1,z^{1/p})$ with $0<z<L=2^p$, the altitude to the base midpoint gives the following area raised to power $p/2$.
+
+\[g(z)=4^{-p/2}z^{1/2}(4-x)^{p/4},\qquad x=z^{2/p}.\]
+
+Since $zx'=2x/p$, logarithmic differentiation gives
+
+\[\frac{zg'}{g}=\frac{2-x}{4-x},\qquad\frac{z^2g''}{g}=\frac{2[(p-2)x-2p]}{p(4-x)^2}.\]
+
+Set $K=(2p/(p-2))^{p/2}$. Since $p>4$, we have $0<K<L$ and $g$ is strictly convex on $(K,L)$. Take $z_1=(2K+L)/3$ and $z_2=(K+2L)/3$. The combined triangle is the midpoint triangle scaled by $2^{1/p}$ and remains nondegenerate. Thus
+
+\[M(c)^{p/2}=2g((z_1+z_2)/2)<g(z_1)+g(z_2).\]
+
+\section*{References and scope}
+
+[1] Zixuan He, The sharp power-sum range for maximal polygon area. Zenodo, 2026-12-10. DOI 10.5281/zenodo.25026762.
+
+[2] Nilotpal Kanti Sinha, Mathematics Stack Exchange, questions 5153591 and 5152423. See also cubesteak, answer 5152427.
+
+[3] Iosif Pinelis, Cyclic polygons with given edge lengths: Existence and uniqueness. Journal of Geometry 82 (2005), 156–171. DOI 10.1007/s00022-005-1752-8.
+
+Reference [1] already states and proves the range, equality and sharpness. Here we use chain merging, a fixed parameter and an isosceles section. ChatGPT derived and wrote the supplied draft. Codex checked references, revised the argument, ran tests and formalized the theorem in Lean. The geometric statement passed kernel checking in the model on the next page. No independent peer review is claimed.
+
+\newpage
+\section*{Appendix  Formal statement and verification}
+
+The proof uses Lean 4.24.0 with Mathlib of the same version. The names below belong to the Polygon namespace. The index type is any finite type with at least three elements. The common index represents any prescribed pairing.
+
+\section*{Geometric objects}
+
+The plane consists of pairs of reals. Starting at a point, sum successive edge vectors and close with the forced last edge. The squared norms match the squared lengths in a permutation of the list. The edge parameter runs over $[0,1)$. Pairwise disjointness of these half-open segments excludes repeated points except for closure.
+
+Area is half the absolute shoelace sum. Only positive areas enter the set. The supremum is proved attained by points on a circle. Equivalence to Lebesgue measure of the interior is outside the formalization.
+
+\section*{What was checked}
+
+$\mathtt{main\_inequality}$ proves attainment for all three lists, admissibility of the combined list, the inequality and both directions of equality. $\mathtt{counterexamples}$ covers every real $p>4$ with three sides. For $p\ge1$, $\mathtt{optimal\_range}$ equates universal validity with $p\le4$.
+
+The code obtains a radius by the intermediate value theorem, proves invertibility of the Jacobian and applies a local inverse theorem. No geometric axiom is added. Two local builds and axiom checks for 96 named theorems passed. The declarations were also replayed in the same Lean kernel version.
+
+\end{document}
